@@ -45,6 +45,7 @@ modules:
     - mod_ssl
     - openssl-devel
     - pgadmin4
+    - pgadmin4-httpd
     - podman-machine
     - postgresql
     - postgresql-server
@@ -60,6 +61,7 @@ modules:
     - rustfmt
     - stack
     - strace
+    - tcpdump
 - type: default-flatpaks
   configurations:
     - notify: true
